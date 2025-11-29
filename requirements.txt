@@ -1,0 +1,5 @@
+typer
+curl_cffi
+beautifulsoup4
+lxml
+pillow

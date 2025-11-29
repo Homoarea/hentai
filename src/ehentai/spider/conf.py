@@ -25,27 +25,3 @@ CATS_BG_COLOR={
     "Asian Porn":"\x1b[48;5;212m",
     "Misc":"\x1b[48;5;250m",
 }
-@unique
-class FONT_STYLE(Enum):
-    reset="\x1b[0m"
-    bold="\x1b[1m"
-    faint="\x1b[2m"
-    italic="\x1b[3m"
-    underline="\x1b[4m"
-    blink="\x1b[5m"
-    reverse="\x1b[7m"
-    hidden="\x1b[8m"
-    strikethrough="\x1b[9m"
-
-class FONT_COLOR(Enum):
-    red="\x1b[38;5;160m"
-    brown="\x1b[38;5;130m"
-    orange="\x1b[38;5;208m"
-    yellow="\x1b[38;5;226m"
-    green="\x1b[38;5;112m"
-    blue1="\x1b[38;5;45m"
-    blue2="\x1b[38;5;21m"
-    purple="\x1b[38;5;134m"
-    pink="\x1b[38;5;199m"
-    
-RESET="\x1b[0m"

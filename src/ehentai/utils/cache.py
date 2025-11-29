@@ -2,7 +2,7 @@ import json
 import os
 from PIL import Image
 import platform
-from ehentai.api import get_Page,Page
+from ehentai.spider.api import get_Page,Page
 
 # home path
 HOME:str

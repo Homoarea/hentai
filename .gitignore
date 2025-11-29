@@ -38,6 +38,17 @@ MANIFEST
 *.manifest
 *.spec
 
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
