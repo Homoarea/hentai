@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 import time
-from ehentai.conf import CATS
+from conf import CATS
 from curl_cffi import requests
 
 DOMAIN_E="e-hentai.org"

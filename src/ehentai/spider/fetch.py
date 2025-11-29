@@ -1,7 +1,6 @@
 from bs4 import BeautifulSoup
 import os
-from ehentai.conf import FONT_STYLE,CATS_BG_COLOR,RESET
-from ehentai.connect import get_sp,next_view,get_response
+from connect import get_sp,next_view,get_response
 import time
 # book
 class Gallery:
@@ -20,7 +19,7 @@ class Gallery:
         self.s_tags=s_tags
     
     def __str__(self):
-        return f"Cat:{FONT_STYLE.bold.value}{CATS_BG_COLOR[self.cat]}{self.cat:^12}{RESET}\tURL:{FONT_STYLE.underline.value}{self.view_url}{RESET}\nName:\t{self.name}\nTags:\t{self.s_tags}\n{"_"*20}"
+        return self.name
     def __repr__(self):
         return f"<{self.name}>"
     

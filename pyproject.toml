@@ -1,0 +1,13 @@
+[project]
+name = "ehentai"
+version = "0.3.0"
+description = "Python for viewing e-hentai"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "lxml>=6.0.2",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
